@@ -6,6 +6,8 @@ export const CASES = {
 
 export const PROJECTS = {
   LOVEG: '/projects/loveg-v1-v2',
+  /** Produtos no ar, ver `data/products.ts`. */
+  PRODUCT: '/projects/:slug',
 };
 
 export const CODE_SAMPLES = {

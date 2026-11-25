@@ -3,9 +3,13 @@ import { expect, test } from '@playwright/test';
 /**
  * Cada card da home é um link para a página do case. O `getByRole('heading')`
  * evita o strict mode do Playwright: o título do card e o parágrafo de
- * descrição são dois links distintos para a mesma rota.
+ * descrição são dois links distintos para a mesma rota. O `exact` impede que
+ * "Loveg" case também com "Loveg - v1 / v2".
  */
 const CARDS = [
+  { name: 'Loveg', url: '/projects/loveg' },
+  { name: 'Swyllet', url: '/projects/swyllet' },
+  { name: 'Ciclo Livre', url: '/projects/ciclo-livre' },
   { name: 'Sistema de Gestão de Sellers', url: '/cases/store' },
   { name: 'Sistema de Autenticação', url: '/cases/freight-login' },
   { name: 'App Broker', url: '/cases/app-broker' },
@@ -26,8 +30,8 @@ for (const card of CARDS) {
   test(`navega para ${card.name}`, async ({ page }) => {
     await page.goto('/');
     await page
-      .getByRole('heading', { name: card.name })
-      .getByRole('link')
+      .getByRole('heading')
+      .getByRole('link', { name: card.name, exact: true })
       .click();
 
     await expect(page).toHaveURL(card.url);

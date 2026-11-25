@@ -166,7 +166,7 @@ export const EXPERIENCES: Experience[] = [
 export const SIDE_PROJECT = {
   name: 'Loveg',
   role: 'Founder & Lead Developer',
-  period: 'Nov/2014 — Mai/2019 · retomado em 2025',
+  period: 'Nov/2014 — Mai/2019 · retomado em 2025, no ar desde 2026',
   summary:
     'Primeira plataforma brasileira de relacionamento focada em pessoas vegetarianas e veganas.',
   versions: [
@@ -181,14 +181,15 @@ export const SIDE_PROJECT = {
       caseUrl: '/projects/loveg-v1-v2',
     },
     {
-      title: 'V3 — NextJS + NestJS (em desenvolvimento)',
+      title: 'V3 — NextJS + React Native + NestJS (no ar)',
       bullets: [
-        'Reescrita completa com stack moderna',
-        'PWA-first e server-first, com foco em performance',
-        'Monorepo com Turborepo',
-        'Internacionalização com next-intl',
-        'Type-safe ponta a ponta via OpenAPI',
+        'Reescrita completa, no ar na web (loveg.me) e no Google Play',
+        'Monorepo Turborepo com web, app Expo, API e backoffice',
+        'Type-safe ponta a ponta via OpenAPI, compartilhado entre web e app',
+        'Chat em tempo real, assinatura via Stripe com Pix e boleto',
+        'Internacionalização em pt-BR, inglês e espanhol',
       ],
+      caseUrl: '/projects/loveg',
     },
   ],
   recognition:

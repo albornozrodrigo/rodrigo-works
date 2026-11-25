@@ -15,6 +15,7 @@ const Store = lazy(() => import('./pages/cases-projects/store-api'));
 const AppBroker = lazy(() => import('./pages/cases-projects/app-broker'));
 const FreightLogin = lazy(() => import('./pages/cases-projects/feight-login'));
 const Loveg = lazy(() => import('./pages/cases-projects/loveg'));
+const Product = lazy(() => import('./pages/cases-projects/product'));
 const GraphQLApiSchemaFirst = lazy(
   () => import('./pages/cases-projects/graphql-schema-first'),
 );
@@ -65,6 +66,7 @@ function App() {
             <Route path={CASES.APP_BROKER} element={<AppBroker />} />
             <Route path={CASES.FREIGHT_LOGIN} element={<FreightLogin />} />
             <Route path={PROJECTS.LOVEG} element={<Loveg />} />
+            <Route path={PROJECTS.PRODUCT} element={<Product />} />
             <Route path={CODE_SAMPLES.SWIPE_CARDS} element={<SwipeCards />} />
             <Route path={CODE_SAMPLES.ONBOARDING} element={<Onboarding />} />
             <Route

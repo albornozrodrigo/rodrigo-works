@@ -33,6 +33,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rodrigo-works.vercel.app/projects/loveg</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rodrigo-works.vercel.app/projects/swyllet</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rodrigo-works.vercel.app/projects/ciclo-livre</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rodrigo-works.vercel.app/projects/loveg-v1-v2</loc>
     <priority>0.7</priority>
   </url>
