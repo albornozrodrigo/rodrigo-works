@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
+  "rewrites": [
+    { "source": "/clickspecter", "destination": "/clickspecter.html" },
+    { "source": "/clickspecter/pt", "destination": "/clickspecter/pt.html" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
 }

@@ -23,6 +23,15 @@ export const ROUTES = {
   ARTICLES: '/artigos',
 };
 
+/**
+ * Landing pages dos serviços. Têm cabeçalho e rodapé próprios, e o HTML de cada
+ * uma sai pronto do build (ver `build/landing-html.ts`).
+ */
+export const LANDINGS = {
+  CLICKSPECTER: '/clickspecter',
+  CLICKSPECTER_PT: '/clickspecter/pt',
+};
+
 export const SITE_URL = 'https://rodrigo-works.vercel.app';
 
 /**

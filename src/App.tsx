@@ -3,7 +3,7 @@ import { Route, Routes, useLocation } from 'react-router-dom';
 import { Divider } from './components/divider';
 import { Footer } from './components/footer';
 import { Navbar } from './components/navbar';
-import { CASES, CODE_SAMPLES, PROJECTS, ROUTES } from './consts';
+import { CASES, CODE_SAMPLES, LANDINGS, PROJECTS, ROUTES } from './consts';
 import Home from './pages/home';
 
 /**
@@ -24,6 +24,7 @@ const GraphQLApiCodeFirst = lazy(
 );
 const SwipeCards = lazy(() => import('./pages/code-samples/swipe-cards'));
 const Onboarding = lazy(() => import('./pages/code-samples/onboarding'));
+const ClickSpecter = lazy(() => import('./pages/clickspecter'));
 const Cv = lazy(() => import('./pages/cv'));
 const Articles = lazy(() => import('./pages/articles'));
 const Article = lazy(() => import('./pages/articles/article'));
@@ -51,10 +52,17 @@ const RouteFallback = () => (
   </div>
 );
 
+const LANDING_PATHS = Object.values(LANDINGS);
+
 function App() {
+  const { pathname } = useLocation();
+  // As landings falam com quem não conhece o portfólio: trazem o próprio
+  // cabeçalho e rodapé, no idioma da página.
+  const isLanding = LANDING_PATHS.includes(pathname.replace(/\/+$/, ''));
+
   return (
     <>
-      <Navbar />
+      {!isLanding && <Navbar />}
       <Wrapper>
         <Suspense fallback={<RouteFallback />}>
           <Routes>
@@ -62,6 +70,14 @@ function App() {
             <Route path={ROUTES.CV} element={<Cv />} />
             <Route path={ROUTES.ARTICLES} element={<Articles />} />
             <Route path={`${ROUTES.ARTICLES}/:slug`} element={<Article />} />
+            <Route
+              path={LANDINGS.CLICKSPECTER}
+              element={<ClickSpecter lang="en" />}
+            />
+            <Route
+              path={LANDINGS.CLICKSPECTER_PT}
+              element={<ClickSpecter lang="pt" />}
+            />
             <Route path={CASES.STORE} element={<Store />} />
             <Route path={CASES.APP_BROKER} element={<AppBroker />} />
             <Route path={CASES.FREIGHT_LOGIN} element={<FreightLogin />} />
@@ -81,8 +97,12 @@ function App() {
           </Routes>
         </Suspense>
       </Wrapper>
-      <Divider />
-      <Footer />
+      {!isLanding && (
+        <>
+          <Divider />
+          <Footer />
+        </>
+      )}
     </>
   );
 }

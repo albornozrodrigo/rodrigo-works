@@ -28,6 +28,11 @@ export const Navbar = () => {
                 </a>
               </li>
               <li className="hidden sm:block">
+                <a href="#services" className="hover:text-secondary">
+                  Serviços
+                </a>
+              </li>
+              <li className="hidden sm:block">
                 <a href="#skills" className="hover:text-secondary">
                   Stack
                 </a>
