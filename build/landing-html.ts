@@ -1,12 +1,12 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import type { Plugin } from 'vite';
-import { PROFILE, SITE_URL } from '../src/consts';
+import { PROFILE, SITE_URL } from '../src/consts/index.tsx';
 import {
   CLICKSPECTER,
   CLICKSPECTER_OG_IMAGE,
   type ClickSpecterContent,
-} from '../src/data/clickspecter';
+} from '../src/data/clickspecter.ts';
 
 const LANDINGS = Object.values(CLICKSPECTER);
 

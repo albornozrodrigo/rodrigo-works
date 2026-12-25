@@ -1,4 +1,4 @@
-import { LANDINGS, PROFILE } from '../consts';
+import { LANDINGS, PROFILE } from '../consts/index.tsx';
 
 /**
  * Textos da landing do ClickSpecter, em inglês e português.

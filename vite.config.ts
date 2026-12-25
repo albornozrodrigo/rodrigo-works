@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
-import { landingHtml } from './build/landing-html';
+import { landingHtml } from './build/landing-html.ts';
 
 const isProduction = process.env.NODE_ENV === 'production';
 

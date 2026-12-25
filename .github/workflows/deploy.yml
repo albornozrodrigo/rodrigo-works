@@ -92,14 +92,6 @@ jobs:
       - name: Testes e2e
         run: pnpm test:e2e --project=chromium
 
-      - name: Telas (temporário)
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: shots
-          path: shots/
-          retention-days: 1
-
       - name: Publica relatório
         if: failure()
         uses: actions/upload-artifact@v4
