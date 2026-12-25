@@ -61,10 +61,11 @@ src/
 ├── components/    # UI compartilhada (card, navbar, footer, seo, icons…)
 ├── consts/        # rotas e dados de contato — fonte única de verdade
 ├── content/       # markdown dos artigos publicados
-├── data/          # cv.ts e articles.ts — conteúdo, separado da apresentação
+├── data/          # cv.ts, articles.ts, services.ts… — conteúdo, separado da apresentação
 ├── hooks/
 ├── pages/
 │   ├── home/          # header, sobre, skills e os cards de projeto
+│   ├── clickspecter/  # landing do ClickSpecter, em inglês e português
 │   ├── cv/            # currículo completo, imprimível como PDF
 │   ├── articles/      # listagem e leitura das publicações
 │   ├── cases-projects/# escrita técnica longa de cada case
@@ -97,12 +98,26 @@ JSON-LD de SEO e a página `/cv`. A página `/cv` tem regras de `@media print`,
 então "Imprimir → Salvar como PDF" no navegador gera o currículo em PDF já
 formatado.
 
+### Serviços e landing pages
+
+- A seção "Serviços" da home sai de [`src/data/services.ts`](src/data/services.ts).
+- A landing do ClickSpecter fica em `/clickspecter` (inglês) e `/clickspecter/pt`
+  (português). Os textos dos dois idiomas estão em
+  [`src/data/clickspecter.ts`](src/data/clickspecter.ts), com o mesmo tipo: se
+  faltar uma tradução, o typecheck quebra.
+
 ## SEO
 
 Título, descrição, canonical e Open Graph são definidos por rota pelo
 componente [`<Seo>`](src/components/seo/index.tsx), que usa o hoisting nativo de
 `<title>`/`<meta>` do React 19 — sem `react-helmet`. A home também emite
 JSON-LD `schema.org/Person`.
+
+As landings precisam de mais do que isso, porque os links delas são enviados a
+outras pessoas e a prévia do LinkedIn ou do WhatsApp não executa JavaScript. O
+plugin [`build/landing-html.ts`](build/landing-html.ts) grava, no fim do build,
+um HTML para cada idioma com título, descrição, canonical, `hreflang` e imagem
+próprios, e o `vercel.json` aponta as rotas para eles.
 
 ## Notas de build
 

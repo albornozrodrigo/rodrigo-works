@@ -6,6 +6,7 @@ import { About } from './components/about';
 import { Articles } from './components/articles';
 import { Header } from './components/header';
 import { Projects } from './components/projects';
+import { Services } from './components/services';
 import { Skills } from './components/skills';
 import './home.css';
 
@@ -44,6 +45,8 @@ export default function Home() {
 
       <Header />
       <About />
+      <Divider />
+      <Services />
       <Divider />
       <Skills />
       <Divider />

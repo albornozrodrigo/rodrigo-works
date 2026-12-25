@@ -23,6 +23,12 @@ vi.mock('./pages/cv', () => ({
   default: () => <div data-testid="cv">CV Page</div>,
 }));
 
+vi.mock('./pages/clickspecter', () => ({
+  default: ({ lang }: { lang: string }) => (
+    <div data-testid={`clickspecter-${lang}`}>ClickSpecter</div>
+  ),
+}));
+
 vi.mock('./pages/not-found', () => ({
   default: () => <div data-testid="not-found">Not Found Page</div>,
 }));
@@ -93,6 +99,21 @@ describe('App', () => {
 
     expect(await screen.findByTestId(testId)).toBeInTheDocument();
   });
+
+  it.each([
+    ['/clickspecter', 'clickspecter-en'],
+    ['/clickspecter/', 'clickspecter-en'],
+    ['/clickspecter/pt', 'clickspecter-pt'],
+  ])(
+    'mostra a landing %s sem a navbar e o footer do portfólio',
+    async (route, testId) => {
+      renderAt(route);
+
+      expect(await screen.findByTestId(testId)).toBeInTheDocument();
+      expect(screen.queryByTestId('navbar')).not.toBeInTheDocument();
+      expect(screen.queryByTestId('footer')).not.toBeInTheDocument();
+    },
+  );
 
   it('cai na página 404 em rota desconhecida', async () => {
     renderAt('/rota/que/nao/existe');

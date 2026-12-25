@@ -26,6 +26,10 @@ describe('Navbar', () => {
       'href',
       '#about',
     );
+    expect(screen.getByRole('link', { name: 'Serviços' })).toHaveAttribute(
+      'href',
+      '#services',
+    );
     expect(screen.getByRole('link', { name: 'Stack' })).toHaveAttribute(
       'href',
       '#skills',

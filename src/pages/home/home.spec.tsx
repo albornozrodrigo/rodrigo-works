@@ -17,6 +17,9 @@ describe('home component', () => {
         ),
       ).toBeInTheDocument();
     });
+    expect(
+      screen.getByRole('heading', { level: 2, name: 'Serviços' }),
+    ).toBeInTheDocument();
     expect(screen.getByText('Stack de Tecnologias')).toBeInTheDocument();
     expect(screen.getByText('Resumo profissional')).toBeInTheDocument();
     expect(screen.getByText('Cases e Projetos')).toBeInTheDocument();
