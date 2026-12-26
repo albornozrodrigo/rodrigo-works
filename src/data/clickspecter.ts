@@ -53,7 +53,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     ogLocale: 'en_US',
     seoTitle: 'ClickSpecter: browser tests for web agencies',
     seoDescription:
-      'Use a site once and ClickSpecter repeats it in Chromium, Firefox and WebKit after every update. It runs on your own server, and I set it up for you.',
+      'Use a site once and ClickSpecter repeats every step in Chromium, Firefox and WebKit after every update. It runs on your own server, and I set it up for you.',
     switchTo: {
       label: 'Português',
       path: LANDINGS.CLICKSPECTER_PT,
@@ -61,7 +61,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     },
     hero: {
       title: 'Test every client site after every update',
-      lead: 'Use the site once, and ClickSpecter repeats it in Chromium, Firefox and WebKit. When something breaks, you see the step, the screen and the video. It runs on your own server, and I set it up for you.',
+      lead: 'Use the site once, and ClickSpecter repeats every step in Chromium, Firefox and WebKit. When something breaks, you see the step, the screen and the video. It runs on your own server, and I set it up for you.',
       cta: 'Ask for a demo',
       secondary: 'See how it works',
       imageAlt:
@@ -81,7 +81,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'See what broke',
-          body: 'Each run keeps a screenshot of every step, a video and a Playwright trace. A message on Slack, Teams, Discord or email tells you when a suite fails.',
+          body: 'Each run keeps a screenshot of every step, a video and a Playwright trace. A message on Slack, Teams or Discord, or by email, tells you when a suite fails.',
         },
       ],
     },
@@ -116,7 +116,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     },
     migration: {
       title: 'Bring the tests you already have',
-      body: 'ClickSpecter imports tests from Ghost Inspector and Selenium IDE. Before you save, it shows what was converted and lists every step that has no equivalent. And if you leave one day, your tests can be exported as Playwright code.',
+      body: 'ClickSpecter imports tests from Ghost Inspector and Selenium IDE. Before you save, it shows what was converted and lists every step that has no equivalent. And if you ever stop using it, your tests can be exported as Playwright code.',
     },
     service: {
       title: 'What I do for you',
@@ -202,7 +202,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Veja o que quebrou',
-          body: 'Cada execução guarda uma imagem de cada passo, um vídeo e um trace do Playwright. Uma mensagem no Slack, Teams, Discord ou e-mail avisa quando uma suíte falha.',
+          body: 'Cada execução guarda uma imagem de cada passo, um vídeo e um trace do Playwright. Uma mensagem no Slack, no Teams, no Discord ou por e-mail avisa quando uma suíte falha.',
         },
       ],
     },
@@ -227,7 +227,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Uma página que ficou lenta',
-          body: 'Você define um limite para tempo de carga, mudança de layout, requisições ou peso da página, e o teste falha acima dele.',
+          body: 'Você define um limite para tempo de carga, deslocamento do layout, requisições ou peso da página, e o teste falha acima dele.',
         },
         {
           title: 'Um erro que ninguém vê',
@@ -237,7 +237,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     },
     migration: {
       title: 'Traga os testes que você já tem',
-      body: 'O ClickSpecter importa testes do Ghost Inspector e do Selenium IDE. Antes de salvar, ele mostra o que foi convertido e lista cada passo sem equivalente. E, se um dia você sair, seus testes podem ser exportados como código do Playwright.',
+      body: 'O ClickSpecter importa testes do Ghost Inspector e do Selenium IDE. Antes de salvar, ele mostra o que foi convertido e lista cada passo sem equivalente. E, se um dia você deixar de usar, seus testes podem ser exportados como código do Playwright.',
     },
     service: {
       title: 'O que eu faço por você',
@@ -279,7 +279,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     },
     contact: {
       title: 'Me conte como você testa hoje',
-      body: 'Quantos sites você cuida e o que usa para testar já basta para começar. Você pode escrever em português, inglês ou espanhol.',
+      body: 'Para começar, basta dizer de quantos sites você cuida e o que usa para testá-los. Você pode escrever em português, inglês ou espanhol.',
       cta: 'Escrever para mim',
     },
     mail: {

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Animation } from '../../../../components/animation';
 import { SectionTitle } from '../../../../components/section-title';
+import { CARD_SLIDE } from '../../../../consts';
 import { AppBroker } from './app-broker';
 import { FreightLogin } from './freight-login';
 import { GraphqlApiCodeFirst } from './graphql-code-first';
@@ -42,7 +43,11 @@ export const Projects = () => {
 
         <div className="grid gap-8 lg:grid-cols-2">
           {CARDS.map(({ id, element }, index) => (
-            <Animation key={id} x={index % 2 === 0 ? -50 : 50} once={true}>
+            <Animation
+              key={id}
+              x={index % 2 === 0 ? -CARD_SLIDE : CARD_SLIDE}
+              once={true}
+            >
               {element}
             </Animation>
           ))}
