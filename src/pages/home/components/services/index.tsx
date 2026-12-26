@@ -26,7 +26,7 @@ const ServicePanel = ({ service }: { service: Service }) => (
         <dl className="mt-6 space-y-3">
           {service.includes.map(({ title, body }) => (
             <div key={title} className="sm:flex sm:gap-4">
-              <dt className="text-secondary shrink-0 font-semibold sm:w-24">
+              <dt className="text-secondary shrink-0 font-semibold sm:w-28">
                 {title}
               </dt>
               <dd className="leading-relaxed">{body}</dd>
