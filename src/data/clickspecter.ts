@@ -140,7 +140,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
       items: [
         {
           title: 'How much does it cost?',
-          body: 'It depends on how many tests you want to move. Tell me, and you get the price before any work starts.',
+          body: 'There is a starting fee, which depends on how many tests you want to move, and a monthly fee for hosting and support. You get both before any work starts.',
         },
         {
           title: 'Where does it run?',
@@ -261,7 +261,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
       items: [
         {
           title: 'Quanto custa?',
-          body: 'Depende de quantos testes você quer migrar. Me conte, e você recebe o preço antes de qualquer trabalho começar.',
+          body: 'Há um valor inicial, que depende de quantos testes você quer migrar, e uma mensalidade pela hospedagem e pelo suporte. Você recebe os dois antes de qualquer trabalho começar.',
         },
         {
           title: 'Onde ele roda?',
