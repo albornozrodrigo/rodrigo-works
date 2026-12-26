@@ -4,8 +4,8 @@ import { LANDINGS, PROFILE } from '../consts/index.tsx';
  * Textos da landing do ClickSpecter, em inglês e português.
  *
  * Só entra aqui o que a ferramenta já faz, conferido no repositório dela em
- * dez/2026. Ainda não há versão hospedada, clientes nem preço publicado, então a
- * página não oferece cadastro, download ou depoimentos.
+ * dez/2026. A hospedagem é feita à mão, com um servidor por cliente, e não há
+ * preço publicado, então a página não oferece cadastro, download ou depoimentos.
  *
  * O `build/landing-html.ts` também lê este arquivo, fora do navegador: mantenha
  * só dados, sem React nem ícones.
@@ -53,7 +53,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     ogLocale: 'en_US',
     seoTitle: 'ClickSpecter: browser tests for web agencies',
     seoDescription:
-      'Use a site once and ClickSpecter repeats every step in Chromium, Firefox and WebKit after every update. It runs on your own server, and I set it up for you.',
+      'Use a site once and ClickSpecter repeats every step in Chromium, Firefox and WebKit after every update. I host it for you, on a server for your agency alone.',
     switchTo: {
       label: 'Português',
       path: LANDINGS.CLICKSPECTER_PT,
@@ -61,7 +61,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     },
     hero: {
       title: 'Test every client site after every update',
-      lead: 'Use the site once, and ClickSpecter repeats every step in Chromium, Firefox and WebKit. When something breaks, you see the step, the screen and the video. It runs on your own server, and I set it up for you.',
+      lead: 'Use the site once, and ClickSpecter repeats every step in Chromium, Firefox and WebKit. When something breaks, you see the step, the screen and the video. I host it for you, on a server for your agency alone, so there is nothing to install.',
       cta: 'Ask for a demo',
       secondary: 'See how it works',
       imageAlt:
@@ -77,7 +77,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Run',
-          body: 'Run the test by hand after an update, on a schedule, or from your deploy with the command line or the API. Tests can be grouped in suites, with the browsers that each one needs.',
+          body: 'Run the test by hand after an update, on a schedule, or from your deploy with the API. Tests can be grouped in suites, with the browsers that each one needs.',
         },
         {
           title: 'See what broke',
@@ -122,8 +122,8 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
       title: 'What I do for you',
       items: [
         {
-          title: 'Installation',
-          body: 'I install ClickSpecter on your server and leave it ready for your team to sign in.',
+          title: 'Hosting',
+          body: 'I set up a server for your agency alone and give you its address and an account. With it, you create the accounts of your team.',
         },
         {
           title: 'Migration',
@@ -131,7 +131,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Support',
-          body: 'I help when a test gives your team trouble, and I install the new versions.',
+          body: 'I help when a test gives your team trouble. The server, its backups and the new versions are my job.',
         },
       ],
     },
@@ -143,12 +143,12 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
           body: 'It depends on how many tests you want to move. Tell me, and you get the price before any work starts.',
         },
         {
-          title: 'Is there a hosted version?',
-          body: 'No. It runs on a server of yours that has Docker, so tests, passwords and recordings stay with you.',
+          title: 'Where does it run?',
+          body: 'On a server that I look after and that no other customer uses, so your tests, passwords and recordings are not mixed with anyone else’s. The sites you test have to open from the internet.',
         },
         {
-          title: 'Can one installation hold all my clients?',
-          body: 'Yes, organized in folders and tags. But everyone who signs in sees all of them, because there is no separation by client yet.',
+          title: 'Can I test the sites of all my clients?',
+          body: 'Yes, organized in folders and tags. But everyone on your team sees all of them, because there is no separation by client yet.',
         },
         {
           title: 'Does it test in Safari?',
@@ -177,17 +177,17 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
     ogLocale: 'pt_BR',
     seoTitle: 'ClickSpecter: testes de navegador para agências web',
     seoDescription:
-      'Use o site uma vez e o ClickSpecter repete tudo em Chromium, Firefox e WebKit a cada atualização. Ele roda no seu servidor, e eu instalo para você.',
+      'Use o site uma vez e o ClickSpecter repete tudo em Chromium, Firefox e WebKit a cada atualização. Eu hospedo para você, em um servidor só da sua agência.',
     switchTo: { label: 'English', path: LANDINGS.CLICKSPECTER, htmlLang: 'en' },
     hero: {
       title: 'Teste o site de cada cliente a cada atualização',
-      lead: 'Use o site uma vez, e o ClickSpecter repete tudo em Chromium, Firefox e WebKit. Quando algo quebra, você vê o passo, a tela e o vídeo. Ele roda no seu servidor, e eu instalo para você.',
+      lead: 'Use o site uma vez, e o ClickSpecter repete tudo em Chromium, Firefox e WebKit. Quando algo quebra, você vê o passo, a tela e o vídeo. Eu hospedo para você, em um servidor só da sua agência, e você não instala nada.',
       cta: 'Pedir uma demonstração',
       secondary: 'Ver como funciona',
       imageAlt:
         'Uma execução terminada no ClickSpecter: sete passos que fazem login e enviam um arquivo, cada um com seu tempo e sua tela, todos aprovados.',
       caption:
-        'Uma execução terminada, no site de demonstração que vem com a ferramenta. A interface é em inglês.',
+        'Uma execução terminada, no site de demonstração que vem com a ferramenta. A interface também existe em português.',
     },
     steps: {
       title: 'Como funciona',
@@ -198,7 +198,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Execute',
-          body: 'Rode o teste à mão depois de uma atualização, em horários marcados ou no seu deploy, pela linha de comando ou pela API. Os testes podem ser agrupados em suítes, com os navegadores de que cada uma precisa.',
+          body: 'Rode o teste à mão depois de uma atualização, em horários marcados ou no seu deploy, pela API. Os testes podem ser agrupados em suítes, com os navegadores de que cada uma precisa.',
         },
         {
           title: 'Veja o que quebrou',
@@ -243,8 +243,8 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
       title: 'O que eu faço por você',
       items: [
         {
-          title: 'Instalação',
-          body: 'Instalo o ClickSpecter no seu servidor e deixo tudo pronto para a sua equipe entrar.',
+          title: 'Hospedagem',
+          body: 'Monto um servidor só para a sua agência e entrego o endereço e uma conta. Com ela, você cria as contas da sua equipe.',
         },
         {
           title: 'Migração',
@@ -252,7 +252,7 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
         },
         {
           title: 'Suporte',
-          body: 'Ajudo quando um teste der trabalho para a sua equipe e instalo as versões novas.',
+          body: 'Ajudo quando um teste der trabalho para a sua equipe. O servidor, os backups e as versões novas ficam comigo.',
         },
       ],
     },
@@ -264,12 +264,12 @@ export const CLICKSPECTER: Record<ClickSpecterLang, ClickSpecterContent> = {
           body: 'Depende de quantos testes você quer migrar. Me conte, e você recebe o preço antes de qualquer trabalho começar.',
         },
         {
-          title: 'Existe uma versão hospedada?',
-          body: 'Não. Ele roda em um servidor seu, com Docker, então testes, senhas e gravações ficam com você.',
+          title: 'Onde ele roda?',
+          body: 'Em um servidor que eu mantenho e que nenhum outro cliente usa, então seus testes, senhas e gravações não se misturam com os de ninguém. Os sites testados precisam abrir pela internet.',
         },
         {
-          title: 'Uma instalação atende todos os meus clientes?',
-          body: 'Sim, organizados em pastas e tags. Mas quem entra vê todos eles, porque ainda não há separação por cliente.',
+          title: 'Posso testar os sites de todos os meus clientes?',
+          body: 'Sim, organizados em pastas e tags. Mas cada pessoa da sua equipe vê todos eles, porque ainda não há separação por cliente.',
         },
         {
           title: 'Ele testa no Safari?',

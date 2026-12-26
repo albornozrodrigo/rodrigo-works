@@ -25,7 +25,7 @@ export const SERVICES: Service[] = [
     slug: 'clickspecter',
     name: 'ClickSpecter',
     logo: { src: logo, width: 241, height: 34 },
-    tagline: 'Testes automáticos de sites, no servidor da sua empresa',
+    tagline: 'Testes automáticos de sites, sem instalar nada',
     summary:
       'Você usa o site uma vez, e o ClickSpecter repete tudo em Chromium, Firefox e WebKit a cada atualização. Quando algo quebra, ele mostra o passo, a tela e o vídeo. Eu desenvolvi a ferramenta e cuido dela com a sua equipe.',
     includes: CLICKSPECTER.pt.service.items,
