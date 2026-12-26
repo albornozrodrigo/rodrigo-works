@@ -54,7 +54,7 @@ for (const { path, lang, title } of [
   });
 }
 
-for (const width of [360, 640, 768, 1280]) {
+for (const width of [360, 390, 640, 768, 1024, 1050, 1280, 1920]) {
   test(`nada passa da largura da tela em ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 800 });
 
@@ -65,8 +65,8 @@ for (const width of [360, 640, 768, 1280]) {
     }
 
     await page.goto('/');
-    await expect(page.locator('#services')).toBeAttached();
-    expect(await overflow(page.locator('#services'))).toBeLessThanOrEqual(0);
-    expect(await overflow(page.locator('header'))).toBeLessThanOrEqual(0);
+    // Sem rolar até os cards: eles ainda estão deslocados, à espera da animação.
+    await expect(page.locator('#projects')).toBeAttached();
+    expect(await overflow(page.locator('html')), '/').toBeLessThanOrEqual(0);
   });
 }

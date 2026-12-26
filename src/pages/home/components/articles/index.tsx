@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Animation } from '../../../../components/animation';
 import { Card } from '../../../../components/card';
 import { SectionTitle } from '../../../../components/section-title';
-import { ROUTES } from '../../../../consts';
+import { CARD_SLIDE, ROUTES } from '../../../../consts';
 import { articlesByDate, formatArticleDate } from '../../../../data/articles';
 
 export const Articles = () => {
@@ -18,7 +18,7 @@ export const Articles = () => {
           {articles.map((article, index) => (
             <Animation
               key={article.slug}
-              x={index % 2 === 0 ? -50 : 50}
+              x={index % 2 === 0 ? -CARD_SLIDE : CARD_SLIDE}
               once={true}
             >
               <Card>

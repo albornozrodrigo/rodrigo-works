@@ -32,6 +32,15 @@ export const LANDINGS = {
   CLICKSPECTER_PT: '/clickspecter/pt',
 };
 
+/**
+ * Quanto os cards da home andam para o lado ao entrar na tela, em px.
+ *
+ * Até animar, o card fica deslocado, e esse deslocamento conta na largura da
+ * página. Por isso ele não pode passar da margem lateral da seção (`px-6`, 24
+ * px): com 50 px, a home inteira rolava para o lado.
+ */
+export const CARD_SLIDE = 24;
+
 export const SITE_URL = 'https://rodrigo-works.vercel.app';
 
 /**
